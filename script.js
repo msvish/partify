@@ -52,7 +52,7 @@ document.getElementById("model").addEventListener("change", (event) => {
 });
 
 document.getElementById("productType").addEventListener("change", (event) => {
-  selected.productType = e.target.value;
+  selected.productType = event.target.value;
   document.getElementById("submitBtn").disabled = !selected.productType;
 });
 
